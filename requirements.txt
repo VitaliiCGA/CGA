@@ -2,5 +2,7 @@ streamlit
 pandas
 requests
 numpy
-openai
 python-dotenv
+fastapi
+uvicorn
+openai
