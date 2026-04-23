@@ -1,7 +1,8 @@
 import requests
 import pandas as pd
 
-BASE_URL = "https://api.binance.com"
+# Для публічних ринкових даних Binance рекомендує саме цей endpoint
+BASE_URL = "https://data-api.binance.vision"
 
 
 def fetch_24h_tickers():
